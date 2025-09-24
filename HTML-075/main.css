@@ -1,0 +1,20 @@
+ html {
+         font-size: 22px
+      }
+            
+     body {
+      background-color: #d7bcbc;
+       color: rgb(197, 105, 197);
+  }
+
+  a{
+    color: aliceblue;
+  }
+
+  a:visited{
+    color: beige;
+  }
+
+  a:hover{
+    color: blueviolet;
+  }
